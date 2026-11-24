@@ -1,0 +1,29 @@
+/* Teal accent, tuned separately for dark and light themes so text on accent stays readable. */
+:root {
+	--sl-color-accent-low: #0b3b3a;
+	--sl-color-accent: #14a39a;
+	--sl-color-accent-high: #a8efe8;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #c9f2ee;
+	--sl-color-accent: #0a7c75;
+	--sl-color-accent-high: #064e4a;
+}
+
+/* ASCII diagrams should never wrap. */
+.sl-markdown-content pre code {
+	white-space: pre;
+}
+
+.sl-markdown-content details {
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.5rem;
+	padding: 0.5rem 1rem;
+	margin-block: 0.75rem;
+}
+
+.sl-markdown-content details summary {
+	cursor: pointer;
+	font-weight: 600;
+}
